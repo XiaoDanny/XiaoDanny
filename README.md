@@ -1,10 +1,9 @@
 # Daniel Coyle
 
-Incoming SWE at Akamai (Control Plane, Inference Cloud).
+SWE at Akamai (Control Plane, Inference Cloud).
 
-CS grad, UC Irvine. Pursuing MS CS at Georgia Tech (OMSCS).
+CS grad, UC Irvine.
 
-Currently Reverse-engineering and decompiling the closed-source Halo: MCC engine in C++ to understand systems
-undocumented by the original developers. Designing and implementing runtime hooks with MinHook to add features not originally supported in the source code. [https://github.com/megabitt01/AlphaRing]
+Dev for Alpha Ring & Project Eclipse
 
-📍 Birmingham, AL · ✉️ danieljcoyle02@gmail.com
+danieljcoyle02@gmail.com

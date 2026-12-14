@@ -1,5 +1,3 @@
-# Daniel Coyle
-
 SWE at Akamai (Control Plane, Inference Cloud).
 
 CS grad, UC Irvine.
